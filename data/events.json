@@ -1,5 +1,98 @@
 {
   "schemaVersion": 1,
-  "updatedAt": null,
-  "events": []
+  "updatedAt": "2026-12-08T10:00:00+09:00",
+  "events": [
+    {
+      "id": "20261207-nvidia-mellanox-samr",
+      "title": "NVIDIA, Mellanox 인수 당시 중국 규제당국과 비공개 조건 합의 증언",
+      "summary": "미 하원에 공개된 NVIDIA 법무총괄 Tim Teter의 선서 증언에서 2020년 Mellanox 인수 승인 과정에 중국 SAMR의 조건이 포함됐고, 일부 조건이 비공개로 유지됐다는 사실이 확인됐다.",
+      "market": "US",
+      "category": "corporate",
+      "status": "ONGOING",
+      "occurredAt": "2026-12-07",
+      "updatedAt": "2026-12-08T10:00:00+09:00",
+      "tickers": [
+        "NVDA"
+      ],
+      "keywords": [
+        "NVIDIA",
+        "Mellanox",
+        "SAMR",
+        "중국",
+        "인수",
+        "수출통제"
+      ],
+      "url": "./events/2026-12-07/nvidia-mellanox-samr.html"
+    },
+    {
+      "id": "20261204-solidigm-marcy-withdrawal",
+      "title": "Solidigm, 뉴욕주 Marcy NAND 공장 추진 철회",
+      "summary": "SK하이닉스 미국 자회사 Solidigm이 뉴욕주 Marcy의 NAND 공장 추진을 중단하고 부지 옵션을 종료했다. 보도된 초기 투자 규모는 약 450억 달러이며, 미국 NAND 증설 전체를 포기한 것은 아니다.",
+      "market": "KR",
+      "category": "semiconductor",
+      "status": "ONGOING",
+      "occurredAt": "2026-12-04",
+      "updatedAt": "2026-12-08T10:00:00+09:00",
+      "tickers": [
+        "000660.KS"
+      ],
+      "keywords": [
+        "SK하이닉스",
+        "Solidigm",
+        "NAND",
+        "Marcy",
+        "뉴욕",
+        "다롄",
+        "수출허가"
+      ],
+      "url": "./events/2026-12-04/solidigm-marcy-nand-fab.html"
+    },
+    {
+      "id": "20261208-ai-memory-auto-supply",
+      "title": "AI 데이터센터가 메모리 공급을 압박…자동차 업계 DRAM 확보 경쟁",
+      "summary": "AI 데이터센터 확장으로 DRAM 공급 경쟁이 자동차 업계까지 번지고 있다는 보도가 나왔다. Subaru 인디애나 공장의 3일 생산 중단 사례가 언급됐지만, 자동차 업계 전반의 광범위한 생산 차질이 확인된 것은 아니다.",
+      "market": "GLOBAL",
+      "category": "supply-chain",
+      "status": "ONGOING",
+      "occurredAt": "2026-12-08",
+      "updatedAt": "2026-12-08T10:00:00+09:00",
+      "tickers": [
+        "MU",
+        "GM",
+        "F"
+      ],
+      "keywords": [
+        "AI 데이터센터",
+        "DRAM",
+        "자동차",
+        "Subaru",
+        "Micron",
+        "메모리 공급망"
+      ],
+      "url": "./events/2026-12-08/ai-memory-auto-supply.html"
+    },
+    {
+      "id": "20261203-ustr-korea-section301",
+      "title": "USTR, 한국 제조업 관련 Section 301 조사에서 최대 15% 관세 제안…조건부 25% 가능성",
+      "summary": "USTR이 한국의 제조업 구조적 과잉생산 관련 행위를 문제 삼아 한국산 제품에 최대 15% 추가 관세를 제안하고, 협의·약속이 불충분하다고 판단할 경우 최대 25%를 검토할 수 있다고 공고했다. 반도체 제품은 제안된 조치의 예외 목록에 포함됐다.",
+      "market": "KR",
+      "category": "policy",
+      "status": "ONGOING",
+      "occurredAt": "2026-12-03",
+      "updatedAt": "2026-12-08T10:00:00+09:00",
+      "tickers": [
+        "005930.KS",
+        "000660.KS"
+      ],
+      "keywords": [
+        "USTR",
+        "Section 301",
+        "관세",
+        "한국",
+        "무역정책",
+        "반도체 예외"
+      ],
+      "url": "./events/2026-12-03/ustr-korea-section301.html"
+    }
+  ]
 }
