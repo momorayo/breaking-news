@@ -1,0 +1,13 @@
+(() => {
+const $=id=>document.getElementById(id),list=$("event-list"),empty=$("empty-state");let events=[];
+const markets={US:"미국",KR:"한국",GLOBAL:"글로벌"},cats={semiconductor:"반도체",ai:"AI·데이터센터",corporate:"기업·경영",policy:"정책·규제","supply-chain":"공급망",other:"기타"},statuses={NEW:"신규",ONGOING:"진행 중",RESOLVED:"해결",WITHDRAWN:"철회"};
+const safe=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const date=v=>{if(!v)return"";const d=new Date(v);return Number.isNaN(d.getTime())?safe(v):new Intl.DateTimeFormat("ko-KR",{year:"numeric",month:"2-digit",day:"2-digit",timeZone:"Asia/Seoul"}).format(d)};
+function render(){const q=$("search").value.trim().toLowerCase(),m=$("market-filter").value,c=$("category-filter").value,s=$("status-filter").value;
+const rows=events.filter(e=>[e.title,e.summary,e.market,e.category,...(e.tickers||[]),...(e.keywords||[])].join(" ").toLowerCase().includes(q)&& (m==="all"||e.market===m)&&(c==="all"||e.category===c)&&(s==="all"||e.status===s));
+$("event-count").textContent=rows.length;list.innerHTML="";empty.hidden=rows.length>0;
+if(!rows.length){$("empty-title").textContent=events.length?"조건에 맞는 이벤트가 없습니다.":"아직 등록된 이벤트가 없습니다.";$("empty-copy").textContent=events.length?"검색어나 필터 조건을 바꿔보세요.":"검증을 마친 중요한 사건이 등록되면 이곳에 최신순으로 표시됩니다.";return}
+for(const e of rows){const a=document.createElement("a"),href=e.url||"#";a.className="event-card";a.href=href;if(href.startsWith("http")){a.target="_blank";a.rel="noopener"}a.innerHTML=`<div class="card-top"><div class="tags"><span class="tag urgent">${safe(markets[e.market]||e.market||"시장")}</span><span class="tag">${safe(cats[e.category]||"이벤트")}</span><span class="tag status-${safe(e.status||"NEW")}">${safe(statuses[e.status]||"신규")}</span></div><time class="event-date">${date(e.updatedAt||e.occurredAt)}</time></div><h3>${safe(e.title)}</h3><p class="event-summary">${safe(e.summary)}</p><div class="card-bottom"><span class="tickers">${(e.tickers||[]).map(safe).join(" · ")}</span><span class="read-more">상세 보고서 보기 ↗</span></div>`;list.appendChild(a)}}
+["search","market-filter","category-filter","status-filter"].forEach(id=>$(id).addEventListener(id==="search"?"input":"change",render));
+fetch("./data/events.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{events=Array.isArray(d.events)?d.events.slice():[];events.sort((a,b)=>new Date(b.updatedAt||b.occurredAt||0)-new Date(a.updatedAt||a.occurredAt||0));$("updated-at").textContent=d.updatedAt?"데이터 업데이트 "+date(d.updatedAt):"아카이브 준비 완료";render()}).catch(()=>{list.innerHTML="";empty.hidden=false;$("empty-title").textContent="이벤트 데이터를 불러오지 못했습니다.";$("empty-copy").textContent="잠시 후 다시 확인해 주세요.";$("event-count").textContent="—"})
+})();
