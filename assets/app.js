@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id),list=$("event-list"),empty=$("empty-state");let events=[];
 const markets={US:"미국",KR:"한국",GLOBAL:"글로벌"},cats={semiconductor:"반도체",ai:"AI·데이터센터",corporate:"기업·경영",policy:"정책·규제","supply-chain":"공급망",other:"기타"},statuses={NEW:"신규",ONGOING:"진행 중",RESOLVED:"해결",WITHDRAWN:"철회"};
 const safe=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const date=v=>{if(!v)return"";const d=new Date(v);if(Number.isNaN(d.getTime()))return safe(v);const opts={year:"numeric",month:"2-digit",day:"2-digit",timeZone:"Asia/Seoul"};if(typeof v==="string"&&!/^\\d{4}-\\d{2}-\\d{2}$/.test(v)){opts.hour="2-digit";opts.minute="2-digit";opts.hourCycle="h23"}return new Intl.DateTimeFormat("ko-KR",opts).format(d)};
+const date=v=>{if(!v)return"";const d=new Date(v);if(Number.isNaN(d.getTime()))return safe(v);const opts={year:"numeric",month:"2-digit",day:"2-digit",timeZone:"Asia/Seoul"};if(typeof v==="string"&&v.length!==10){opts.hour="2-digit";opts.minute="2-digit";opts.hourCycle="h23"}return new Intl.DateTimeFormat("ko-KR",opts).format(d)};
 function render(){const q=$("search").value.trim().toLowerCase(),m=$("market-filter").value,c=$("category-filter").value,s=$("status-filter").value;
 const rows=events.filter(e=>[e.title,e.summary,e.market,e.category,...(e.tickers||[]),...(e.keywords||[])].join(" ").toLowerCase().includes(q)&& (m==="all"||e.market===m)&&(c==="all"||e.category===c)&&(s==="all"||e.status===s));
 $("event-count").textContent=rows.length;list.innerHTML="";empty.hidden=rows.length>0;
