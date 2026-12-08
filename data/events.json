@@ -1,7 +1,32 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T17:23:00+09:00",
+  "updatedAt": "2026-12-09T02:14:00+09:00",
   "events": [
+    {
+      "id": "20261207-tesla-spacex-merger-termination",
+      "title": "Tesla·SpaceX, 합병 협상 종료…기업결합 조건·기업가치 합의 실패",
+      "summary": "양사는 기업결합 조건, 특히 기업가치와 가격에 합의하지 못해 협상을 종료하고 각각 특별위원회를 해산했다. 합병 기대에 따른 시너지 프리미엄은 약화될 수 있으나, Terafab 등 기존 사업 협력의 지속 여부는 별도 확인이 필요하다.",
+      "market": "US",
+      "category": "corporate",
+      "status": "TERMINATED",
+      "occurredAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-09T02:14:00+09:00",
+      "tickers": [
+        "TSLA",
+        "SPCX"
+      ],
+      "keywords": [
+        "Tesla",
+        "SpaceX",
+        "합병 협상 종료",
+        "기업가치",
+        "Elon Musk",
+        "Terafab",
+        "AI 인프라"
+      ],
+      "url": "./events/2026-12-07/tesla-spacex-merger-termination.html"
+    },
     {
       "id": "20261208-korea-us-texas-ai-power-76b",
       "title": "미국, 텍사스 AI 전력 프로젝트에 한국의 76억 달러 추가 출자 요청",
