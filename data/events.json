@@ -1,7 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T14:45:00+09:00",
+  "updatedAt": "2026-12-08T17:23:00+09:00",
   "events": [
+    {
+      "id": "20261208-korea-us-texas-ai-power-76b",
+      "title": "미국, 텍사스 AI 전력 프로젝트에 한국의 76억 달러 추가 출자 요청",
+      "summary": "미국이 텍사스주 AI 데이터센터 전력 공급용 가스복합발전 프로젝트를 위해 한국에 76억 달러 추가 출자를 요청했다는 사실이 12월 8일 공개됐다. 요청 전달일은 10월 15일이며, 한국 정부의 송금 결정은 미정이다.",
+      "market": "KR",
+      "category": "policy",
+      "status": "ONGOING",
+      "occurredAt": "2026-10-15",
+      "publishedAt": "2026-12-08T11:13:00+09:00",
+      "updatedAt": "2026-12-08T17:23:00+09:00",
+      "tickers": [
+        "NEXT",
+        "한국 발전·플랜트 기자재"
+      ],
+      "keywords": [
+        "한미 전략투자",
+        "76억 달러",
+        "텍사스",
+        "AI 데이터센터",
+        "Project Star",
+        "외환"
+      ],
+      "url": "./events/2026-12-08/korea-us-texas-ai-power-76b-funding-request.html"
+    },
     {
       "id": "20261206-lges-cyberattack",
       "title": "LG에너지솔루션, 사이버 공격으로 글로벌 공장 15곳 가동 중단…13곳 재개",
