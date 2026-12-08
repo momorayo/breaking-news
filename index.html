@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827">
+<meta name="description" content="미국·한국 시장의 투자 판단에 영향을 주는 주요 기업·산업·정책 이벤트 긴급 뉴스 아카이브">
+<title>Breaking News | Investment Event Intelligence</title><link rel="stylesheet" href="./assets/style.css"><script src="./assets/app.js" defer></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="./"><span class="brand-mark">BN</span><span>BREAKING <b>NEWS</b></span></a><span class="topbar-note">INVESTMENT EVENT INTELLIGENCE</span></header>
+<main class="shell">
+<section class="hero"><div class="eyebrow"><span class="pulse"></span> US &amp; KOREA MARKETS</div><h1>투자에 영향을 주는<br><em>중요한 사건만</em> 추적합니다.</h1><p class="hero-copy">기업의 중대 발표부터 반도체·AI 공급망, 규제와 정책 변화까지. 확인된 사실을 중심으로 사건별 분석을 축적합니다.</p><div class="hero-meta"><span>BREAKING EVENT ARCHIVE</span><span id="updated-at">데이터 확인 중</span></div></section>
+<section class="toolbar"><label class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="기업명, 키워드, 티커 검색" autocomplete="off"></label><div class="filters">
+<select id="market-filter" aria-label="시장 필터"><option value="all">전체 시장</option><option value="US">미국</option><option value="KR">한국</option><option value="GLOBAL">글로벌</option></select>
+<select id="category-filter" aria-label="분야 필터"><option value="all">전체 분야</option><option value="semiconductor">반도체</option><option value="ai">AI·데이터센터</option><option value="corporate">기업·경영</option><option value="policy">정책·규제</option><option value="supply-chain">공급망</option><option value="other">기타</option></select>
+<select id="status-filter" aria-label="상태 필터"><option value="all">전체 상태</option><option value="NEW">신규</option><option value="ONGOING">진행 중</option><option value="RESOLVED">해결</option><option value="WITHDRAWN">철회</option></select></div></section>
+<section class="list-heading"><div><div class="section-kicker">EVENT FEED</div><h2>긴급 이벤트 <span id="event-count">0</span></h2></div><span class="sort-note">최신 업데이트 순</span></section>
+<section id="event-list" class="event-list" aria-live="polite"><div class="loading-state">이벤트 목록을 불러오는 중입니다…</div></section>
+<section id="empty-state" class="empty-state" hidden><div class="empty-icon">⌁</div><h3 id="empty-title">아직 등록된 이벤트가 없습니다.</h3><p id="empty-copy">검증을 마친 중요한 사건이 등록되면 이곳에 최신순으로 표시됩니다.</p></section>
+<footer class="footer"><div class="footer-brand">BREAKING NEWS <span>·</span> INVESTMENT RADAR</div><p>사실 확인과 출처 검증을 우선합니다. 투자 판단은 원문 자료와 최신 공시를 함께 확인하세요.</p><a href="https://github.com/momorayo/breaking-news" target="_blank" rel="noopener">GitHub 저장소 ↗</a></footer>
+</main></body></html>
