@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T10:00:00+09:00",
+  "updatedAt": "2026-12-08",
   "events": [
     {
       "id": "20261207-nvidia-mellanox-samr",
@@ -22,7 +22,8 @@
         "인수",
         "수출통제"
       ],
-      "url": "./events/2026-12-07/nvidia-mellanox-samr.html"
+      "url": "./events/2026-12-07/nvidia-mellanox-samr.html",
+      "publishedAt": "2026-12-08T05:16:00+09:00"
     },
     {
       "id": "20261204-solidigm-marcy-withdrawal",
@@ -45,7 +46,8 @@
         "다롄",
         "수출허가"
       ],
-      "url": "./events/2026-12-04/solidigm-marcy-nand-fab.html"
+      "url": "./events/2026-12-04/solidigm-marcy-nand-fab.html",
+      "publishedAt": "2026-12-04"
     },
     {
       "id": "20261208-ai-memory-auto-supply",
@@ -69,7 +71,8 @@
         "Micron",
         "메모리 공급망"
       ],
-      "url": "./events/2026-12-08/ai-memory-auto-supply.html"
+      "url": "./events/2026-12-08/ai-memory-auto-supply.html",
+      "publishedAt": "2026-12-08"
     },
     {
       "id": "20261203-ustr-korea-section301",
@@ -92,7 +95,8 @@
         "무역정책",
         "반도체 예외"
       ],
-      "url": "./events/2026-12-03/ustr-korea-section301.html"
+      "url": "./events/2026-12-03/ustr-korea-section301.html",
+      "publishedAt": "2026-12-03"
     }
   ]
 }
