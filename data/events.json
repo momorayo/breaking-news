@@ -1,7 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T02:27:00+09:00",
+  "updatedAt": "2026-12-10T03:27:00+09:00",
   "events": [
+    {
+      "id": "20261209-samsung-modexus-14-5b-acquisition",
+      "title": "삼성전자, 미국 Modexus 100% 인수 계약…약 145억 달러 투입",
+      "summary": "삼성전자가 미국 데이터센터 냉각·HVAC 기업 Modexus 지분 100%를 약 144.6억 달러(공시 환산 약 19조 199억 원)에 인수하기로 확정 계약을 체결했다. 현금 지급이며 주주 승인·미국 반독점 심사·CFIUS 등 조건 충족 후 2027년 3분기 내 종결을 목표로 한다.",
+      "market": "KR",
+      "category": "corporate",
+      "status": "ONGOING",
+      "occurredAt": "2026-12-08",
+      "publishedAt": "2026-12-09T07:55:00+09:00",
+      "updatedAt": "2026-12-10T03:27:00+09:00",
+      "tickers": [
+        "005930",
+        "MOD"
+      ],
+      "keywords": [
+        "삼성전자",
+        "Modexus",
+        "M&A",
+        "AI 데이터센터",
+        "냉각",
+        "HVAC",
+        "액체냉각",
+        "145억 달러"
+      ],
+      "url": "./events/2026-12-09/samsung-modexus-acquisition.html"
+    },
+    {
+      "id": "20261209-globalfoundries-silicon-photonics-300m-award",
+      "title": "미 상무부, GlobalFoundries에 최대 3억 달러 실리콘 포토닉스 R&D 지원 확정",
+      "summary": "미 상무부 CHIPS R&D Office가 GlobalFoundries에 최대 3억 달러를 지원하는 최종 R&D 협약을 체결했다. 미국 내 Photonics Technology Center와 차세대 실리콘 포토닉스·co-packaged optics 개발을 지원하며, 최대 5년간 마일스톤 달성 조건으로 지급된다.",
+      "market": "US",
+      "category": "semiconductor",
+      "status": "ONGOING",
+      "occurredAt": "2026-12-09",
+      "publishedAt": "2026-12-09",
+      "updatedAt": "2026-12-10T03:27:00+09:00",
+      "tickers": [
+        "GFS"
+      ],
+      "keywords": [
+        "GlobalFoundries",
+        "실리콘 포토닉스",
+        "co-packaged optics",
+        "CHIPS Act",
+        "AI 데이터센터",
+        "광인터커넥트",
+        "3억 달러"
+      ],
+      "url": "./events/2026-12-09/globalfoundries-silicon-photonics-300m-award.html"
+    },
     {
       "id": "20261209-gaon-cable-us-ai-datacenter-busduct-order",
       "title": "가온전선, 미국 초대형 AI 데이터센터에 1,340억원 버스덕트 공급",
