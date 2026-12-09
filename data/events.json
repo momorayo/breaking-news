@@ -1,7 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T02:14:00+09:00",
+  "updatedAt": "2026-12-10T00:30:00+09:00",
   "events": [
+    {
+      "id": "20261209-kolon-tissuegene-100b-capital-raise",
+      "title": "코오롱, 코오롱티슈진에 1,000억 원 출자…TG-C 추가 임상 3상 준비",
+      "summary": "코오롱티슈진이 최대주주 코오롱을 대상으로 2,290,688주 제3자배정 유상증자를 결정해 약 1,000억 원을 조달한다. 자금은 TG-C 추가 임상 3상 준비에 사용될 예정이며, 기존 보통주 대비 약 13.5% 신주 발행에 따른 희석이 발생한다.",
+      "market": "KR",
+      "category": "corporate",
+      "status": "ANNOUNCED",
+      "occurredAt": "2026-12-09",
+      "publishedAt": "2026-12-09T10:54:00+09:00",
+      "updatedAt": "2026-12-10T00:30:00+09:00",
+      "tickers": [
+        "002020",
+        "950160"
+      ],
+      "keywords": [
+        "코오롱",
+        "코오롱티슈진",
+        "TG-C",
+        "인보사",
+        "유상증자",
+        "제3자배정",
+        "임상 3상",
+        "1,000억 원"
+      ],
+      "url": "./events/2026-12-09/kolon-tissuegene-100b-capital-raise.html"
+    },
+    {
+      "id": "20261209-ddp-metsera-termination-notice",
+      "title": "디앤디파마텍, Metsera 경구 비만치료제 기술이전 계약 해지권 행사 통지",
+      "summary": "디앤디파마텍이 Metsera의 계약상 개발 의무 불이행을 이유로 5억8,650만 달러 규모 기술이전 계약의 해지권 행사 통지를 발송했다. 해지가 확정되면 기술 권리가 반환되지만, 현재는 해지 절차 개시 단계이며 상대방 이의제기 가능성이 남아 있다.",
+      "market": "KR",
+      "category": "corporate",
+      "status": "TERMINATION_NOTICE",
+      "occurredAt": "2026-12-09",
+      "publishedAt": "2026-12-09",
+      "updatedAt": "2026-12-10T00:30:00+09:00",
+      "tickers": [
+        "347850",
+        "PFE"
+      ],
+      "keywords": [
+        "디앤디파마텍",
+        "Metsera",
+        "Pfizer",
+        "경구용 비만치료제",
+        "기술이전",
+        "계약 해지권",
+        "Diligence Obligation"
+      ],
+      "url": "./events/2026-12-09/ddp-metsera-termination-notice.html"
+    },
     {
       "id": "20261207-tesla-spacex-merger-termination",
       "title": "Tesla·SpaceX, 합병 협상 종료…기업결합 조건·기업가치 합의 실패",
