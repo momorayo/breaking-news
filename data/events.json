@@ -1,7 +1,73 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T03:27:00+09:00",
+  "updatedAt": "2026-12-10T04:27:00+09:00",
   "events": [
+    {
+      "id": "20261209-mirae-industry-china-test-equipment-order",
+      "title": "미래산업, 중국 NEXMEMORY에 136억 원 반도체 검사장비 공급",
+      "summary": "미래산업이 중국 NEXMEMORY와 136억 원 규모 반도체 검사장비 공급계약을 체결했다. 2025년 연결 매출의 26.78%이며 2028년 2월까지 납품하는 계약이다. 실제 매출 인식은 납품 진행에 따라 달라진다.",
+      "market": "KR",
+      "category": "semiconductor",
+      "status": "NEW",
+      "occurredAt": "2026-12-08",
+      "publishedAt": "2026-12-09T11:27:00+09:00",
+      "updatedAt": "2026-12-10T04:27:00+09:00",
+      "tickers": [
+        "025560"
+      ],
+      "keywords": [
+        "미래산업",
+        "NEXMEMORY",
+        "반도체 검사장비",
+        "중국",
+        "136억원"
+      ],
+      "url": "./events/2026-12-09/mirae-industry-china-test-equipment-order.html"
+    },
+    {
+      "id": "20261209-daedong-turnaround-mna-review",
+      "title": "대동, 재무구조 개선 위해 자산매각·사업합리화·M&A 검토…주관사 선정",
+      "summary": "대동이 경영 정상화 및 재무구조 개선을 위해 자산 매각·사업 합리화·인력 효율화·추가 자금조달·M&A 등을 검토할 주관사를 선정했다고 해명공시했다. 회사 전체 매각이나 거래 조건은 확정되지 않았다.",
+      "market": "KR",
+      "category": "corporate",
+      "status": "ONGOING",
+      "occurredAt": "2026-12-09",
+      "publishedAt": "2026-12-09T09:46:00+09:00",
+      "updatedAt": "2026-12-10T04:27:00+09:00",
+      "tickers": [
+        "000490"
+      ],
+      "keywords": [
+        "대동",
+        "M&A",
+        "자구책",
+        "재무구조 개선",
+        "자산매각"
+      ],
+      "url": "./events/2026-12-09/daedong-turnaround-mna-review.html"
+    },
+    {
+      "id": "20261209-hanwha-ocean-lngc-10-vessel-order",
+      "title": "한화오션, 미주 선주로부터 LNG운반선 10척 3조 2,222억 원 수주",
+      "summary": "한화오션이 미주 지역 선주와 LNG운반선 10척 건조 계약을 체결했다. 계약금액은 최근 매출의 25.2%이며 2031년 5월까지 건조·인도 일정이다. 계약 총액은 장기간에 걸쳐 인식될 수익이며 당기 매출이 아니다.",
+      "market": "KR",
+      "category": "corporate",
+      "status": "NEW",
+      "occurredAt": "2026-12-09",
+      "publishedAt": "2026-12-09T09:36:00+09:00",
+      "updatedAt": "2026-12-10T04:27:00+09:00",
+      "tickers": [
+        "042660"
+      ],
+      "keywords": [
+        "한화오션",
+        "LNG운반선",
+        "LNGC",
+        "3조2222억원",
+        "미주 선주"
+      ],
+      "url": "./events/2026-12-09/hanwha-ocean-lngc-10-vessel-order.html"
+    },
     {
       "id": "20261209-samsung-modexus-14-5b-acquisition",
       "title": "삼성전자, 미국 Modexus 100% 인수 계약…약 145억 달러 투입",
