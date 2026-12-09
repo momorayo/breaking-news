@@ -1,7 +1,73 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T04:27:00+09:00",
+  "updatedAt": "2026-12-10T06:27:00+09:00",
   "events": [
+    {
+      "id": "20261209-adtechnology-euclyd-ai-asic-development",
+      "title": "에이디테크놀로지, 네덜란드 AI 가속기 기업 Euclyd와 274억 원 ASIC 개발 계약",
+      "summary": "에이디테크놀로지가 AI 가속기 개발·판매사 Euclyd Netherlands와 273.6억 원 규모 ASIC 개발 계약을 체결했다. 최근 매출의 16.63%이며 2028년 말까지 진행된다. Euclyd의 상용 제품 출시 및 계약 이행은 아직 미래 과제다.",
+      "market": "KR",
+      "category": "semiconductor",
+      "status": "NEW",
+      "occurredAt": "2026-12-08",
+      "publishedAt": "2026-12-09T16:31:00+09:00",
+      "updatedAt": "2026-12-10T06:27:00+09:00",
+      "tickers": [
+        "200710"
+      ],
+      "keywords": [
+        "에이디테크놀로지",
+        "Euclyd",
+        "ASIC",
+        "AI 가속기",
+        "주문형 반도체"
+      ],
+      "url": "./events/2026-12-09/adtechnology-euclyd-ai-asic-development.html"
+    },
+    {
+      "id": "20261209-apsatellite-lunar-lander-computing-contract",
+      "title": "AP위성, 한국항공우주연구원과 달 착륙선 탑재컴퓨팅 개발 210억 원 계약",
+      "summary": "AP위성이 한국항공우주연구원과 달 착륙선 통합 탑재컴퓨팅·관리장치 개발 계약을 체결했다. 계약금액은 210.4억 원으로 2025년 매출의 44%지만 계약기간은 2032년 말까지 약 73개월이며 선급금은 없다.",
+      "market": "KR",
+      "category": "corporate",
+      "status": "NEW",
+      "occurredAt": "2026-12-08",
+      "publishedAt": "2026-12-09T16:53:00+09:00",
+      "updatedAt": "2026-12-10T06:27:00+09:00",
+      "tickers": [
+        "211270"
+      ],
+      "keywords": [
+        "AP위성",
+        "한국항공우주연구원",
+        "달 착륙선",
+        "탑재컴퓨팅",
+        "우주"
+      ],
+      "url": "./events/2026-12-09/apsatellite-lunar-lander-computing-contract.html"
+    },
+    {
+      "id": "20261209-miraecompany-samsung-semiconductor-equipment",
+      "title": "미래컴퍼니, 삼성전자와 64억 원 반도체 제조장비 공급계약",
+      "summary": "미래컴퍼니가 삼성전자와 64.09억 원 규모 반도체 제조장비 공급계약을 체결했다. 최근 매출의 15.67%이며 2027년 7월까지 공급한다. 대금은 장비 입고 후 90%, 셋업 종료 후 10% 지급 조건이다.",
+      "market": "KR",
+      "category": "semiconductor",
+      "status": "NEW",
+      "occurredAt": "2026-12-08",
+      "publishedAt": "2026-12-09T10:31:38+09:00",
+      "updatedAt": "2026-12-10T06:27:00+09:00",
+      "tickers": [
+        "049950",
+        "005930"
+      ],
+      "keywords": [
+        "미래컴퍼니",
+        "삼성전자",
+        "반도체 제조장비",
+        "64억원"
+      ],
+      "url": "./events/2026-12-09/miraecompany-samsung-semiconductor-equipment.html"
+    },
     {
       "id": "20261209-mirae-industry-china-test-equipment-order",
       "title": "미래산업, 중국 NEXMEMORY에 136억 원 반도체 검사장비 공급",
