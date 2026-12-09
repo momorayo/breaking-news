@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T07:27:00+09:00",
+  "updatedAt": "2026-12-10T08:27:00+09:00",
   "events": [
     {
       "id": "20261209-yeosu-petrochemical-restructuring-agreement",
@@ -285,14 +285,14 @@
     },
     {
       "id": "20261208-nvidia-export-diversion-indictment",
-      "title": "미 법무부, Nvidia GPU 탑재 서버 중국 우회 반출 혐의 추가 기소",
-      "summary": "미 법무부가 Nvidia 기술이 포함된 고성능 서버를 중국으로 우회 반출하려 한 혐의로 중국인 사업가 등을 추가 기소했다. 기소는 혐의 제기이며 Nvidia나 Megaspeed의 유죄·위법행위가 확정된 것은 아니다.",
+      "title": "Nvidia, 지연 제출 10-Q에서 내부통제 취약점·정부 조사·잠재적 중대 수출 제재 위험 공개",
+      "summary": "Nvidia가 12월 9일 분기보고서에서 SEC·법무부·상무부 등의 조사, 대만향 통제 제품 출하 재검토, 잠재적으로 중대한 수출통제 벌금·제재, 내부회계관리제도 중대한 취약점 및 관련 주주 소송을 공개했다. 과거 재무제표 오류는 확인되지 않았으며 실제 위반·제재와 손실 규모는 미확정이다.",
       "market": "US",
       "category": "policy",
       "status": "ONGOING",
       "occurredAt": "2026-12-08",
       "publishedAt": "2026-12-09",
-      "updatedAt": "2026-12-10T02:27:00+09:00",
+      "updatedAt": "2026-12-10T08:27:00+09:00",
       "tickers": [
         "NVDA",
         "SMCI"
@@ -303,7 +303,13 @@
         "수출통제",
         "중국",
         "GPU 서버",
-        "미 법무부"
+        "미 법무부",
+        "10-Q",
+        "내부회계관리제도",
+        "중대한 취약점",
+        "대만 출하",
+        "잠재적 수출 제재",
+        "주주 소송"
       ],
       "url": "./events/2026-12-08/nvidia-export-diversion-indictment.html"
     },
