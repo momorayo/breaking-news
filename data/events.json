@@ -1,7 +1,60 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T00:30:00+09:00",
+  "updatedAt": "2026-12-10T01:27:00+09:00",
   "events": [
+    {
+      "id": "20261209-hanwha-austal-usa-negotiations",
+      "title": "한화에어로스페이스, Austal USA 주요 실사 완료…인수 계약 조건 협상",
+      "summary": "한화에어로스페이스 종속회사 Hanwha Defense USA가 Austal USA 인수를 위한 주요 실사를 마치고 계약 조건을 협상 중이라고 공시했다. 인수가격·방식·시점은 미확정이며, 과거 보도된 최대 1.7조 원은 확정 거래금액이 아니다.",
+      "market": "KR",
+      "category": "corporate",
+      "status": "ONGOING",
+      "occurredAt": "2026-12-09",
+      "publishedAt": "2026-12-09T16:26:00+09:00",
+      "updatedAt": "2026-12-10T01:27:00+09:00",
+      "tickers": [
+        "012450",
+        "ASB.AX"
+      ],
+      "keywords": [
+        "한화에어로스페이스",
+        "Austal USA",
+        "Hanwha Defense USA",
+        "미국 조선",
+        "방산",
+        "인수 협상"
+      ],
+      "url": "./events/2026-12-09/hanwha-austal-usa-negotiations.html"
+    },
+    {
+      "id": "20261209-semi-equipment-forecast-279b",
+      "title": "SEMI, 2028년 글로벌 반도체 장비 시장 2,790억 달러 전망…기존 전망 대폭 상향",
+      "summary": "SEMI가 AI·첨단 로직·HBM 투자를 근거로 글로벌 반도체 제조장비 매출 전망을 2026년 1,820억 달러, 2028년 2,790억 달러로 제시했다. 2026년 DRAM 장비 매출 전망은 461억 달러(+65%)로 상향됐지만, 장비시장 전망이 개별 메모리 업체의 확정 투자나 실적을 의미하지는 않는다.",
+      "market": "GLOBAL",
+      "category": "semiconductor",
+      "status": "NEW",
+      "occurredAt": "2026-12-09",
+      "publishedAt": "2026-12-09T10:00:00+09:00",
+      "updatedAt": "2026-12-10T01:27:00+09:00",
+      "tickers": [
+        "005930",
+        "000660",
+        "AMAT",
+        "LRCX",
+        "ASML"
+      ],
+      "keywords": [
+        "SEMI",
+        "반도체 장비",
+        "AI",
+        "HBM",
+        "DRAM",
+        "WFE",
+        "CAPEX",
+        "2028년 전망"
+      ],
+      "url": "./events/2026-12-09/semi-equipment-forecast-279b.html"
+    },
     {
       "id": "20261209-kolon-tissuegene-100b-capital-raise",
       "title": "코오롱, 코오롱티슈진에 1,000억 원 출자…TG-C 추가 임상 3상 준비",
