@@ -1,7 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T06:27:00+09:00",
+  "updatedAt": "2026-12-10T07:27:00+09:00",
   "events": [
+    {
+      "id": "20261209-yeosu-petrochemical-restructuring-agreement",
+      "title": "여수 1호 석유화학 구조재편, 4개사 통합법인 주요 조건 합의",
+      "summary": "여천NCC·롯데케미칼·한화솔루션·DL케미칼이 통합법인 설립의 핵심 쟁점에 합의했다. 롯데케미칼 사업 분할·통합과 한화솔루션·DL케미칼 현물출자, 3사 각 33.3% 공동경영을 추진하며 에틸렌 생산능력 연 139만 톤 감축을 목표로 한다. 각사 이사회 의결, 12월 18일 업무협약 및 공정위 기업결합 심사는 남아 있다.",
+      "market": "KR",
+      "category": "corporate",
+      "status": "ONGOING",
+      "occurredAt": "2026-12-09",
+      "publishedAt": "2026-12-09T11:10:00+09:00",
+      "updatedAt": "2026-12-10T07:27:00+09:00",
+      "tickers": [
+        "011170",
+        "009830",
+        "000210"
+      ],
+      "keywords": [
+        "여수 1호 프로젝트",
+        "롯데케미칼",
+        "한화솔루션",
+        "DL케미칼",
+        "여천NCC",
+        "석유화학 구조재편",
+        "에틸렌 139만 톤 감축"
+      ],
+      "url": "./events/2026-12-09/yeosu-petrochemical-restructuring-agreement.html"
+    },
     {
       "id": "20261209-adtechnology-euclyd-ai-asic-development",
       "title": "에이디테크놀로지, 네덜란드 AI 가속기 기업 Euclyd와 274억 원 ASIC 개발 계약",
