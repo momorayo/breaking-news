@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T10:00:00+09:00",
+  "updatedAt": "2026-12-14T10:39:49+09:00",
   "events": [
     {
       "id": "20261210-fed-december-2026-rate-hike",
@@ -342,13 +342,13 @@
     {
       "id": "20261208-nvidia-export-diversion-indictment",
       "title": "Nvidia, 지연 제출 10-Q에서 내부통제 취약점·정부 조사·잠재적 중대 수출 제재 위험 공개",
-      "summary": "Nvidia가 12월 9일 10-Q에서 Megaspeed 관련 정부 조사, 내부통제 중대한 취약점 및 잠재적 수출 제재 위험을 공개했다. DOJ는 12월 8일 Megaspeed 및 중국 고객을 위한 Nvidia GPU 서버 우회 조달 혐의로 추가 기소장을 공개했고, Reuters는 12월 12일 앨리스 황이 공식 퇴임 후에도 중국 연결회사를 통해 사업에 관여했다는 문서·관계자 기반 후속 취재를 보도했다. 앨리스 황이나 Nvidia 법인에 대한 유죄 판단은 없으며 각 혐의와 보도를 구분해야 한다.",
+      "summary": "Nvidia가 12월 9일 10-Q에서 Megaspeed 관련 정부 조사, 내부통제 중대한 취약점 및 잠재적 수출 제재 위험을 공개했다. DOJ는 12월 8일 Megaspeed 및 중국 고객을 위한 Nvidia GPU 서버 우회 조달 혐의로 추가 기소장을 공개했고, Reuters는 12월 12일 앨리스 황이 공식 퇴임 후에도 중국 연결회사를 통해 사업에 관여했다는 문서·관계자 기반 후속 취재를 보도했다. 앨리스 황이나 Nvidia 법인에 대한 유죄 판단은 없으며 각 혐의와 보도를 구분해야 한다. BIS는 11월 25일 Federal Register 최종규칙으로 싱가포르·말레이시아·태국의 메가스피드 관련 법인 등 7곳을 Entity List에 추가했다. EAR 적용 품목 전반에 라이선스가 필요하고 심사는 거부 추정 원칙이며, 11월 23일 이미 운송 중이던 일부 화물의 경과조치는 12월 23일까지다.",
       "market": "US",
       "category": "policy",
       "status": "ONGOING",
       "occurredAt": "2026-12-08",
       "publishedAt": "2026-12-09",
-      "updatedAt": "2026-12-14T10:00:00+09:00",
+      "updatedAt": "2026-12-14T10:39:49+09:00",
       "tickers": [
         "NVDA",
         "SMCI"
@@ -370,7 +370,16 @@
         "Longteng",
         "Reuters 12월 12일",
         "추가 기소장",
-        "중국 연결회사"
+        "중국 연결회사",
+        "Entity List",
+        "BIS 최종규칙",
+        "Federal Register 2026-23999",
+        "7개 법인",
+        "말레이시아",
+        "싱가포르",
+        "태국",
+        "거부 추정",
+        "12월 23일 경과조치"
       ],
       "url": "./events/2026-12-08/nvidia-export-diversion-indictment.html"
     },
